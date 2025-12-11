@@ -1,0 +1,33 @@
+{
+  "generator-jhipster": {
+    "applicationType": "monolith",
+    "authenticationType": "jwt",
+    "baseName": "boutiqueAdja",
+    "buildTool": "maven",
+    "cacheProvider": "ehcache",
+    "clientFramework": "react",
+    "clientTestFrameworks": [],
+    "clientTheme": "none",
+    "creationTimestamp": 1765484608150,
+    "databaseType": "sql",
+    "devDatabaseType": "postgresql",
+    "enableHibernateCache": true,
+    "enableTranslation": true,
+    "entities": [],
+    "feignClient": null,
+    "jhipsterVersion": "8.11.0",
+    "jwtSecretKey": "NGM5OGRkZThkYmRlOWY2ODdkZTE0OTVmODVmNWJjYzJlMTY1YzA3ZDBiNjg1ZmViNTY1YTZiMjBmMGZmNjY2NTRlOGQ3MTcwMGNkY2I2MjFmMjJhMzhkMDk2Mzk5MDQ4NDZlNDk1MjlkNTgzZWE2MTlmNTRlNTE1ZGE3YTE1YTM=",
+    "languages": ["fr"],
+    "microfrontend": null,
+    "microfrontends": [],
+    "nativeLanguage": "fr",
+    "packageName": "com.itd.boutiqueadja",
+    "prodDatabaseType": "postgresql",
+    "reactive": false,
+    "serverPort": null,
+    "serviceDiscoveryType": null,
+    "syncUserWithIdp": null,
+    "testFrameworks": [],
+    "withAdminUi": true
+  }
+}
