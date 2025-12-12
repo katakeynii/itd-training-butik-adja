@@ -50,6 +50,9 @@ public class CacheConfiguration {
             createCache(cm, com.itd.boutiqueadja.domain.User.class.getName());
             createCache(cm, com.itd.boutiqueadja.domain.Authority.class.getName());
             createCache(cm, com.itd.boutiqueadja.domain.User.class.getName() + ".authorities");
+            createCache(cm, com.itd.boutiqueadja.domain.Category.class.getName());
+            createCache(cm, com.itd.boutiqueadja.domain.Category.class.getName() + ".products");
+            createCache(cm, com.itd.boutiqueadja.domain.Product.class.getName());
             // jhipster-needle-ehcache-add-entry
         };
     }
